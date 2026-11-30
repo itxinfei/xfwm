@@ -1,0 +1,52 @@
+# Xinfei 外卖系统 — 项目文档
+
+**版本**: 2026-08-29  
+**范围**: 项目概览、技术栈、模块清单与职责、API 端点分组、数据模型、后台页面清单、关键设计决策
+
+---
+
+## 文档索引
+
+| 文件 | 内容 |
+|---|---|
+| [项目总览.md](./项目总览.md) | 项目概览、技术栈、目录结构、构建与运行 |
+| [模块与接口.md](./模块与接口.md) | 业务模块清单、Controller 与 API 端点分组 |
+| [数据模型.md](./数据模型.md) | 持久化实体、字段约定、多租户与乐观锁策略 |
+| [后台页面清单.md](./后台页面清单.md) | 管理后台页面清单、目录结构、组件与样式规范（页面业务归属仍有效；技术栈口径以 `AGENTS.md` 与迁移计划为准） |
+| [Element-Plus迁移计划.md](./Element-Plus迁移计划.md) | 后台 Vue3 + Element Plus 现状契约、Vue2/Vue3 与 Element UI2/EP 对照表、新页面骨架、封装规范与排查清单（AI agent 写后台页面前必读） |
+| [架构设计.md](./架构设计.md) | 分层架构、异常处理、多租户、安全、约定等关键设计决策 |
+| 需求文档/ | 需求文档集（**仅本地资料，不发布到公网站点**）：约束.md、功能升级.md、PRD.md、UI设计.md、Java设计.md、功能调研.md |
+
+---
+
+## 线上入口
+
+同一个站点发布在两处，内容完全一致，按自己网络能打开的那个用：
+
+| 入口 | Cloudflare Pages（国内快） | GitHub Pages（海外稳） |
+|---|---|---|
+| 官网首页 | https://xinfei-2kh.pages.dev | https://itxinfei.github.io/xinfei/ |
+| API 文档 | https://xinfei-2kh.pages.dev/api.html | https://itxinfei.github.io/xinfei/api.html |
+| 文档站 | https://xinfei-2kh.pages.dev/doc.html | https://itxinfei.github.io/xinfei/doc.html |
+
+文档站渲染的就是本目录下的 Markdown，两站读同一份源文件。
+
+---
+
+## 快速入口
+
+- **想快速了解"这个系统是干什么的"** → [项目总览.md](./项目总览.md)
+- **想查某个业务模块提供了哪些 API** → [模块与接口.md](./模块与接口.md)
+- **想查某张表对应的实体类和字段** → [数据模型.md](./数据模型.md)
+- **想查某个功能在哪个页面** → [后台页面清单.md](./后台页面清单.md)
+- **想理解"为什么代码是这样写的"** → [架构设计.md](./架构设计.md)
+
+---
+
+## 项目速览
+
+- **性质**: 多租户餐饮全栈系统（开源自托管，面向商家自行部署与二开）
+- **后端**: Spring Boot 4.0.10 + MyBatis-Plus 3.5.17 + JDK 25（2026-10-20 从 Boot 2.4.5 / JDK 8 一步升级；详见 `AGENTS.md` 技术栈节）
+- **前端**: 三端免构建静态资源 —— 管理后台 Vue3 + Element Plus、用户点餐端 Vue3 + Vant 4、骑手端 Vue3 + Vant 4（均为原生 JS，无编译步骤）；小程序端 `miniapp/` 为独立 uni-app pnpm 工程
+- **规模**: 41 个模块（40 个业务 + 1 个 JDK 25 演示 `concurrency`）/ 117 个 Controller / 901 个 API 端点 / 129 个持久化实体 / 136 张数据表（V1 基线 129，V8/V12~V16 新增 7）/ 后台 70 个页面（`backend/page/**/*.html`，不含 `_templates`）+ 1 个标准模板 `page/_templates/list-page.html` + 1 个壳层 `index.html` / 后台 API 封装 39 个 `backend/api/*.js`。前端技术栈以 `AGENTS.md` 与 [Element-Plus迁移计划.md](./Element-Plus迁移计划.md) 为准
+- **测试**: 157 个可执行测试类（另有 1 个抽象基类 `BaseControllerTest`）、1160 个 `@Test`（2026-11-04 静态统计；最近一次全量 `mvn test` 为 2026-10-20 的 1064 个用例、0 失败 0 跳过，含 JaCoCo 覆盖率报告）
