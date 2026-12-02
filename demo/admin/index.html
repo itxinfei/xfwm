@@ -614,7 +614,7 @@
               if (res && res.code === 1 && res.data) {
                 if (res.data.name) {
                   self.shopName = res.data.name
-                  document.title = res.data.name + '管理端'
+                  document.title = '心飞外卖 · 管理端演示'
                 }
                 // 仅商家自定义 Logo 才替换默认图标；RestaurantController 无自定义 logo 时回吐哨兵值 images/common/logo.png（无前导斜杠）
                 if (res.data.logo && res.data.logo !== 'images/common/logo.png') {
