@@ -31,31 +31,24 @@
 <a href="https://github.com/itxinfei/xfwm"><img src="docs/badges/shield-github.svg" alt="GitHub 镜像"></a>
 </p>
 
-<p>
-  <b>GitHub Pages</b>
-  <a href="https://itxinfei.github.io/xfwm/"><b>🌐 官网演示</b></a>
+<p align="center">
+  <b>GitHub Pages</b>　
+  <a href="https://itxinfei.github.io/xfwm/"><b>🌐 官网</b></a> ·
+  <a href="https://itxinfei.github.io/xfwm/demo/admin/"><b>🖥 后台演示</b></a> ·
+  <a href="https://itxinfei.github.io/xfwm/demo/app/"><b>📱 点餐端 H5</b></a> ·
+  <a href="https://itxinfei.github.io/xfwm/demo/rider/login.html"><b>🛵 骑手端</b></a>
 </p>
 
-<p>
-  <b>Cloudflare</b>
-  <a href="https://itxinfei-xfwm.pages.dev/xfwm/"><b>🌐 官网演示</b></a>
+<p align="center">
+  <b>Cloudflare</b>　
+  <a href="https://itxinfei-xfwm.pages.dev/xfwm/"><b>🌐 官网</b></a> ·
+  <a href="https://itxinfei-xfwm.pages.dev/xfwm/demo/admin/"><b>🖥 后台演示</b></a> ·
+  <a href="https://itxinfei-xfwm.pages.dev/xfwm/demo/app/"><b>📱 点餐端 H5</b></a> ·
+  <a href="https://itxinfei-xfwm.pages.dev/xfwm/demo/rider/login"><b>🛵 骑手端</b></a>
 </p>
 
-<p>
-<sub>两站内容一致，按自己的网络选一个打得开的；API 文档 <a href="https://itxinfei-xfwm.pages.dev/xfwm/api.html">api.html</a>、文档站 <a href="https://itxinfei-xfwm.pages.dev/xfwm/doc.html">doc.html</a> 同路径都有</sub>
-</p>
-
-<p>
-  <b>🖥 后台演示</b>
-  <a href="https://itxinfei.github.io/xfwm/demo/admin/">GitHub</a> · <a href="https://itxinfei-xfwm.pages.dev/demo/admin/">Cloudflare</a>
-  &nbsp;&nbsp;<b>📱 点餐端</b>
-  <a href="https://itxinfei.github.io/xfwm/demo/app/">GitHub</a> · <a href="https://itxinfei-xfwm.pages.dev/demo/app/">Cloudflare</a>
-  &nbsp;&nbsp;<b>🛵 骑手端</b>
-  <a href="https://itxinfei.github.io/xfwm/demo/rider/login.html">GitHub</a> · <a href="https://itxinfei-xfwm.pages.dev/demo/rider/login">Cloudflare</a>
-</p>
-
-<p>
-<sub>演示为静态页面 + 本地假数据，不连后端；后台账号 admin / 123456，骑手端 13800000000 / 123456，两个登录页都已预填，点餐端扫码即用</sub>
+<p align="center">
+<sub>演示为静态页面 + 本地假数据，不连后端；后台 admin / 123456，骑手端 13800000000 / 123456，两个登录页均已预填，点餐端扫码即用；API 文档 <a href="https://itxinfei-xfwm.pages.dev/xfwm/api.html">api.html</a>、文档站 <a href="https://itxinfei-xfwm.pages.dev/xfwm/doc.html">doc.html</a> 同路径都有</sub>
 </p>
 
 <sub>
@@ -70,8 +63,7 @@
 <tr>
 <td align="center" width="100%">
 <b>本项目以 AGPL-3.0 授权（双许可）：可免费使用、修改、分发，包括商业用途；对外提供服务须公开修改后的源码，闭源商用可购买商业许可</b><br>
-另提供商业授权、二次开发、私有化部署、功能定制与项目讲解服务 &nbsp;|&nbsp;
-QQ：<code>747011882</code> &nbsp;·&nbsp; 交流群：<code>661543188</code>
+另提供商业授权、二次开发、私有化部署、功能定制与项目讲解服务，联系方式见文末「联系作者」
 </td>
 </tr>
 </table>
@@ -302,7 +294,7 @@ mvn spring-boot:run
 >
 > 也可以走旧的手工建表路径（`src/test/resources/schema*.sql` + `db/seed-minimal.sql`，`CREATE TABLE IF NOT EXISTS` 可重复执行）：先手工建完表再启动，Flyway 同样只记基线。这套夹具 2026-10-16 起已与 V1 基线结构核验一致（129 张表，列、索引、排序规则零漂移），两条路径任选；核验方法见 `docs/FLYWAY_MIGRATION.md` 第 7 节。
 >
-> 想要带演示数据的完整环境：含全部表结构和各端演示数据的全量建库脚本没随仓库发布（体积大，也含本地定制），需要的话走文末 QQ 747011882 或交流群。导入空库后启动，应用只会记基线。
+> 想要带演示数据的完整环境：含全部表结构和各端演示数据的全量建库脚本没随仓库发布（体积大，也含本地定制），需要的话走文末「联系作者」。导入空库后启动，应用只会记基线。
 
 启动后访问：
 
@@ -586,8 +578,6 @@ mvn clean compile
 - 全量建库脚本和演示数据
 - 日常技术答疑与长期维护
 
-<b>商务联系 QQ：<code>747011882</code></b>
-
 </td>
 <td align="center" width="50%">
 
@@ -602,8 +592,7 @@ mvn clean compile
 仓库：[gitee.com/itxinfei/xfwm](https://gitee.com/itxinfei/xfwm)<br>
 官网（两站内容一致，任选一个）：[itxinfei-xfwm.pages.dev/xfwm](https://itxinfei-xfwm.pages.dev/xfwm/)（Cloudflare · 国内快）　·　[itxinfei.github.io/xfwm](https://itxinfei.github.io/xfwm/)（GitHub Pages · 海外稳）<br>
 API 文档：[Cloudflare](https://itxinfei-xfwm.pages.dev/xfwm/api.html)　·　[GitHub Pages](https://itxinfei.github.io/xfwm/api.html)<br>
-GitHub 镜像：[github.com/itxinfei/xfwm](https://github.com/itxinfei/xfwm)<br>
-QQ 交流群：**[661543188](https://qm.qq.com/cgi-bin/qm/qr?k=gNgch-wCkfUu-QbI7DZSudrax2BN7vY0)**
+GitHub 镜像：[github.com/itxinfei/xfwm](https://github.com/itxinfei/xfwm)
 
 </td>
 </tr>
@@ -614,5 +603,17 @@ QQ 交流群：**[661543188](https://qm.qq.com/cgi-bin/qm/qr?k=gNgch-wCkfUu-QbI7
 ### 如果这个项目对你有帮助，欢迎点个 Star
 
 <a href="https://gitee.com/itxinfei/xfwm"><img src="docs/badges/shield-41.svg" alt="Star"></a>
+
+<br>
+
+### 联系作者
+
+<p align="center">
+  <img src="docs/badges/contact-qq.svg" height="28" alt="QQ 747011882">　
+  <img src="docs/badges/contact-mail.svg" height="28" alt="邮箱 747011882@qq.com">　
+  <a href="https://qm.qq.com/cgi-bin/qm/qr?k=gNgch-wCkfUu-QbI7DZSudrax2BN7vY0"><img src="docs/badges/contact-group.svg" height="28" alt="QQ 群 661543188"></a>
+</p>
+
+<p align="center"><sub>部署、二次开发、毕设答疑加 QQ 或发邮件，群内提问响应更快；商务合作直接加 QQ</sub></p>
 
 </div>
